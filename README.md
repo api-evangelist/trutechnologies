@@ -64,23 +64,84 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-TruTechnologies is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
+TruTechnologies provides clinical trial execution software that enables live data capture at the point of care, protocol‑guided workflows, and real‑time source‑level visibility for sponsors, turning fragmented trial operations into a unified, observable stream for better oversight and decision‑making.
 
-**Areas:** Company
+**Areas:** Clinical Trial Software · Pharma · Biotech · Clinical Data Management · Real‑time Data Capture · Biospecimen Management
 
 ## TruTechnologies on APIs.io
 
 Everything profiled for TruTechnologies is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/trutechnologies/](https://apis.io/providers/trutechnologies/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [TruLab Platform](https://apis.io/apis/trutechnologies/trulab-platform/) — Live data capture and visibility platform for clinical trials.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [TruTechnologies Domain Security](https://apis.io/security/trutechnologies/trutechnologies-domain-security/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://trutechnologies.io)
+- [Website](https://trutechnologies.ai)
+- [Support](https://trutechnologies.ai/support)
+- [Terms of service](https://trutechnologies.ai/terms)
+- [Privacy policy](https://trutechnologies.ai/privacy)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/trutechnologies/](https://apis.io/providers/trutechnologies/).
+**Kin Score 9.4** — minimal · rubric 0.30.0 · scored 2026-12-25
+
+| Facet | Score |
+|---|---|
+| Discoverability | 58.9 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 4.8 |
+| Access clarity | 17.0 |
+
+**Agent readiness 3.0** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 6.3** — Health
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/trutechnologies/](https://apis.io/providers/trutechnologies/).
 
 ## How this profile is made
 
